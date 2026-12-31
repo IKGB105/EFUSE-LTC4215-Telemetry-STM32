@@ -1,0 +1,3 @@
+# ST HAL/CMSIS and middleware are vendored code, not mine
+code/EFUSE_TELEMETRY/Drivers/** linguist-vendored
+code/EFUSE_TELEMETRY/Middlewares/** linguist-vendored
