@@ -27483,7 +27483,7 @@
 	)
 	(gr_text "!padne CURRENT i=50mA f=U2.24 t=U2.23\n"
 		(at 56.9 54.45 0)
-		(layer "F.Cu")
+		(layer "Cmts.User")
 		(uuid "836df55d-3ae5-4f00-9ab1-d4d8a1930975")
 		(effects
 			(font
